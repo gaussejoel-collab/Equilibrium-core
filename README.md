@@ -1,0 +1,2 @@
+# Equilibrium-core
+Application financière 
